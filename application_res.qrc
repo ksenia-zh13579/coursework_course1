@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Rize.mp3">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/music/Rize.mp3</file>
+        <file alias="Freesia.mp3">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/music/Freesia.mp3</file>
+        <file alias="Blessing.mp3">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/music/Blessing.mp3</file>
+        <file alias="Farewell.mp3">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/music/Farewell.mp3</file>
+        <file alias="Menace.mp3">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/music/Menace.mp3</file>
+        <file alias="documents1.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/documents1.png</file>
+        <file alias="documents2.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/documents2.png</file>
+        <file alias="hospital1.jpg">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/hospital1.jpg</file>
+        <file alias="hospital2.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/hospital2.png</file>
+        <file alias="pills2.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/pills2.png</file>
+        <file alias="pills1.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/pills1.png</file>
+        <file alias="doctors1.png">build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/res/images/doctors1.png</file>
+    </qresource>
+</RCC>
