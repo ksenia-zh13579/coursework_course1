@@ -1,1 +1,2 @@
+build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/debug/* filter=lfs diff=lfs merge=lfs -text
 build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/debug/qrc_application_res.cpp filter=lfs diff=lfs merge=lfs -text
